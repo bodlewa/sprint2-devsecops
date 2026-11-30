@@ -1,0 +1,2 @@
+PASS: no environment files or local key files found under /app
+PASS: no environment files or local key files found under static web root

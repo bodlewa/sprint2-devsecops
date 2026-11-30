@@ -63,10 +63,32 @@ trivy image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 sprint2-front
 
 Post-patch smoke test: `docker compose up -d` → all services healthy; `GET /api/hello` returns `database: up`; frontend proxy and actuator health both `UP`.
 
-## 4. Reproduce
+## 4. Sprint 2 completion — Tasks 4–8
+
+**Date:** 2026-11-30 · Final image tag: `v1.0.2`
+
+The final images are non-root and expose port 8080 internally. Compose separates
+services across `frontend-network` and `backend-network`, applies health checks
+and CPU/memory limits, and publishes only the API/frontend to the host in the
+override file. Both semantic-versioned images are available from the loopback
+local registry at `localhost:5000/sprint2/{backend,frontend}:v1.0.2`.
+
+Final rescans used Trivy v0.76.2 against `HIGH,CRITICAL` findings:
+
+| Image | HIGH/CRITICAL findings |
+|---|---:|
+| `localhost:5000/sprint2/backend:v1.0.2` | **0** |
+| `localhost:5000/sprint2/frontend:v1.0.2` | **0** |
+
+The frontend runtime is Nginx `1.30.8-r0`, and the unused Nginx dynamic modules
+were removed to permit the fixed package to be installed.
+
+## 5. Reproduce
 
 ```bash
 docker compose build
-trivy image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 sprint2-backend
-trivy image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 sprint2-frontend
+trivy image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 \
+  localhost:5000/sprint2/backend:v1.0.2
+trivy image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 \
+  localhost:5000/sprint2/frontend:v1.0.2
 ```

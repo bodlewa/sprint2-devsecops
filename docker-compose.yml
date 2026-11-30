@@ -11,31 +11,30 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
     networks:
-      - backend-net
+      - backend-network
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
       interval: 5s
       timeout: 5s
       retries: 10
       start_period: 15s
-    # No host ports: the database is only reachable over the internal backend-net.
+    cpus: 1.0
+    mem_limit: 512m
+    # No host ports: the database is reachable only from the backend network.
 
   backend:
+    image: localhost:5000/sprint2/backend:v1.0.2
     build:
       context: ./backend
       dockerfile: Dockerfile
     restart: unless-stopped
-    env_file:
-      - .env
     environment:
       DB_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-appdb}
       DB_USERNAME: ${POSTGRES_USER:-appuser}
       DB_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}
-    ports:
-      - "8080:8080"
     networks:
-      - frontend-net
-      - backend-net
+      - frontend-network
+      - backend-network
     depends_on:
       db:
         condition: service_healthy
@@ -45,16 +44,17 @@ services:
       timeout: 5s
       retries: 10
       start_period: 40s
+    cpus: 1.0
+    mem_limit: 768m
 
   frontend:
+    image: localhost:5000/sprint2/frontend:v1.0.2
     build:
       context: ./frontend
       dockerfile: Dockerfile
     restart: unless-stopped
-    ports:
-      - "4200:8080"
     networks:
-      - frontend-net
+      - frontend-network
     depends_on:
       backend:
         condition: service_healthy
@@ -64,16 +64,28 @@ services:
       timeout: 5s
       retries: 5
       start_period: 10s
+    cpus: 0.5
+    mem_limit: 128m
+
+  registry:
+    image: registry:2.8.3
+    profiles:
+      - registry
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - registry-data:/var/lib/registry
+    cpus: 0.25
+    mem_limit: 128m
 
 networks:
-  # Frontend <-> backend traffic.
-  frontend-net:
+  frontend-network:
     driver: bridge
-  # Backend <-> database traffic; internal: true keeps it off the host
-  # and unreachable from outside the compose project.
-  backend-net:
+  backend-network:
     driver: bridge
     internal: true
 
 volumes:
   pgdata:
+  registry-data:

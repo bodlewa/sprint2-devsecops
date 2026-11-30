@@ -3,34 +3,40 @@
   "Trivy": {
     "Version": "0.76.2"
   },
-  "ReportID": "01a1d95a-8fd7-74da-a325-c3c101f3d30f",
-  "CreatedAt": "2026-11-14T04:19:13.367320198-05:00",
-  "ArtifactID": "sha256:70dd5746a0f6fb4e8e4b26d52232e3251080dceba98d89cd68314161c85222a6",
-  "ArtifactName": "sprint2-backend",
+  "ReportID": "01a22b51-9c21-7843-91fa-b020f9321937",
+  "CreatedAt": "2026-11-30T09:18:18.401545423+02:00",
+  "ArtifactID": "sha256:71ff372fe51bf44dde9aa2e935e95a40db51fc5695e090dadf991c118f45e2f3",
+  "ArtifactName": "localhost:5000/sprint2/backend:v1.0.2",
   "ArtifactType": "container_image",
   "Metadata": {
-    "Size": 252035584,
+    "Size": 258165248,
     "OS": {
       "Family": "alpine",
       "Name": "3.24.4"
     },
-    "ImageID": "sha256:9cdae4659b8c21f17e4c88efe83cf4c13544356fd0f3a4e1a1f2494d72c4112f",
+    "ImageID": "sha256:5b809ff1ddeeced4e7fec102d89cae80860fc3c0008e0b3d74f067161514cad3",
     "DiffIDs": [
       "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
-      "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604",
-      "sha256:a714898a9445207a44b6842f11dda456832c59e3ba0b1291b600a939ed17edd1",
-      "sha256:1e4a7451e54d8216e1ed1cd31d13f24100f9452ca0878f6275b05e27c8a1402a",
-      "sha256:1dc6b0160837a2dc78570cd427bb9d9a9a4103b73743aa41e09bb82ecbd3c979",
-      "sha256:b60aaef574f412fb973448f3c99d0ea6935de5fe6d13f493131d12ccaa604adb",
-      "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+      "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15",
+      "sha256:1003199a13f8309b2f098895e9f2e8438283b57cc375b0851eaca0625518fe57",
+      "sha256:753b8519b921293a092fc303e97da9623284e604b22343634785a290ba52704d",
+      "sha256:c73075c7408cb0ec7457e2a42c466ffd230ce1cf64e96ec32ed5be6db2f78d3f",
+      "sha256:84dfbdca24d2ba97cb501642d679fad9459703d5d53629130ea7b711affad3ad",
+      "sha256:33a7fddf0ae4976af207e257929fadada5a84011d3beb41efcf2c71008ec11dc",
+      "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
     ],
     "RepoTags": [
-      "sprint2-backend:latest"
+      "localhost:5000/sprint2/backend:v1.0.0",
+      "localhost:5000/sprint2/backend:v1.0.1",
+      "localhost:5000/sprint2/backend:v1.0.2"
     ],
-    "Reference": "sprint2-backend:latest",
+    "RepoDigests": [
+      "localhost:5000/sprint2/backend@sha256:cb0d4c679c40286f0b21ceeb55a92088ec76f8f0d95493286c651534872471d6"
+    ],
+    "Reference": "localhost:5000/sprint2/backend:v1.0.2",
     "ImageConfig": {
       "architecture": "amd64",
-      "created": "2026-11-14T04:16:57.377957549-05:00",
+      "created": "2026-11-30T05:45:07.378868125+02:00",
       "history": [
         {
           "created": "2026-11-05T18:00:28Z",
@@ -44,80 +50,97 @@
           "empty_layer": true
         },
         {
-          "created": "2026-11-05T19:19:00Z",
+          "created": "2026-11-20T17:40:38Z",
           "created_by": "ENV JAVA_HOME=/opt/java/openjdk",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-05T19:19:00Z",
+          "created": "2026-11-20T17:40:38Z",
           "created_by": "ENV PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-05T19:19:00Z",
+          "created": "2026-11-20T17:40:38Z",
           "created_by": "ENV LANG=en_US.UTF-8 LANGUAGE=en_US:en LC_ALL=en_US.UTF-8",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-05T19:19:00Z",
+          "created": "2026-11-20T17:40:38Z",
           "created_by": "RUN /bin/sh -c set -eux;     apk add --no-cache         fontconfig ttf-dejavu         ca-certificates p11-kit-trust         musl-locales musl-locales-lang         tzdata         coreutils         openssl     ;     rm -rf /var/cache/apk/* # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-11-05T19:19:00Z",
-          "created_by": "ENV JAVA_VERSION=jdk-25.0.5+8",
+          "created": "2026-11-20T17:40:38Z",
+          "created_by": "ENV JAVA_VERSION=jdk-25.0.5.1+2",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-05T19:19:05Z",
-          "created_by": "RUN /bin/sh -c set -eux;     ARCH=\"$(apk --print-arch)\";     case \"${ARCH}\" in        aarch64)          ESUM='7c2b97b1b34947399f6c911e5aa69d171b745b0005ea79f47c4f3f1d47554bc2';          BINARY_URL='https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jre_aarch64_alpine-linux_hotspot_25.0.5_8.tar.gz';          ;;        x86_64)          ESUM='b46e981318decb77eda728e006c7678a1ac0c56cf81ae3ad245710c2e4fa1a55';          BINARY_URL='https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jre_x64_alpine-linux_hotspot_25.0.5_8.tar.gz';          ;;        *)          echo \"Unsupported arch: ${ARCH}\";          exit 1;          ;;     esac;     apk add --no-cache --virtual .fetch-deps gnupg;     wget -O /tmp/openjdk.tar.gz ${BINARY_URL};     wget -O /tmp/openjdk.tar.gz.sig ${BINARY_URL}.sig;     export GNUPGHOME=\"$(mktemp -d)\";     gpg --batch --keyserver keyserver.ubuntu.com --recv-keys 3B04D753C9050D9A5D343F39843C48A565F8F04B;     gpg --batch --verify /tmp/openjdk.tar.gz.sig /tmp/openjdk.tar.gz;     rm -rf \"${GNUPGHOME}\" /tmp/openjdk.tar.gz.sig;     echo \"${ESUM} */tmp/openjdk.tar.gz\" | sha256sum -c -;     mkdir -p \"$JAVA_HOME\";     tar --extract         --file /tmp/openjdk.tar.gz         --directory \"$JAVA_HOME\"         --strip-components 1         --no-same-owner     ;     rm -f /tmp/openjdk.tar.gz;     apk del --no-network .fetch-deps; # buildkit",
+          "created": "2026-11-20T17:40:42Z",
+          "created_by": "RUN /bin/sh -c set -eux;     ARCH=\"$(apk --print-arch)\";     case \"${ARCH}\" in        aarch64)          ESUM='2d50e05c4120fb1f35ced1a3cc53aa83040e5732c4e5955461cf2749db69cc2f';          BINARY_URL='https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_aarch64_alpine-linux_hotspot_25.0.5.1_2.tar.gz';          ;;        x86_64)          ESUM='b3d29ef8453da5e29c86b1ae08d8ed2a02597782b4ab5637e87f87b6bcc4cba9';          BINARY_URL='https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_x64_alpine-linux_hotspot_25.0.5.1_2.tar.gz';          ;;        *)          echo \"Unsupported arch: ${ARCH}\";          exit 1;          ;;     esac;     apk add --no-cache --virtual .fetch-deps gnupg;     wget -O /tmp/openjdk.tar.gz ${BINARY_URL};     wget -O /tmp/openjdk.tar.gz.sig ${BINARY_URL}.sig;     export GNUPGHOME=\"$(mktemp -d)\";     gpg --batch --keyserver keyserver.ubuntu.com --recv-keys 3B04D753C9050D9A5D343F39843C48A565F8F04B;     gpg --batch --verify /tmp/openjdk.tar.gz.sig /tmp/openjdk.tar.gz;     rm -rf \"${GNUPGHOME}\" /tmp/openjdk.tar.gz.sig;     echo \"${ESUM} */tmp/openjdk.tar.gz\" | sha256sum -c -;     mkdir -p \"$JAVA_HOME\";     tar --extract         --file /tmp/openjdk.tar.gz         --directory \"$JAVA_HOME\"         --strip-components 1         --no-same-owner     ;     rm -f /tmp/openjdk.tar.gz;     apk del --no-network .fetch-deps; # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-11-05T19:19:05Z",
+          "created": "2026-11-20T17:40:42Z",
           "created_by": "RUN /bin/sh -c set -eux;     echo \"Verifying install ...\";     echo \"java --version\"; java --version;     echo \"Complete.\" # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-11-05T19:19:05Z",
+          "created": "2026-11-20T17:40:42Z",
           "created_by": "COPY --chmod=755 entrypoint.sh /__cacert_entrypoint.sh # buildkit",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-11-05T19:19:05Z",
+          "created": "2026-11-20T17:40:42Z",
           "created_by": "ENTRYPOINT [\"/__cacert_entrypoint.sh\"]",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-12T13:05:43Z",
+          "created": "2026-11-30T03:23:19Z",
           "created_by": "WORKDIR /app",
           "comment": "buildkit.dockerfile.v0"
         },
         {
-          "created": "2026-11-14T09:16:57Z",
-          "created_by": "COPY --chown=10001:10001 /app/app.jar /app/app.jar # buildkit",
-          "comment": "buildkit.dockerfile.v0"
-        },
-        {
-          "created": "2026-11-14T09:16:57Z",
-          "created_by": "USER 10001:10001",
+          "created": "2026-11-30T03:40:32Z",
+          "created_by": "USER root",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-14T09:16:57Z",
+          "created": "2026-11-30T03:40:32Z",
+          "created_by": "RUN /bin/sh -c addgroup -S -g 10001 spring     \u0026\u0026 adduser -S -D -H -u 10001 -G spring spring # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-30T03:45:07Z",
+          "created_by": "COPY --chown=spring:spring /app/app.jar /app/app.jar # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-30T03:45:07Z",
+          "created_by": "USER spring:spring",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-30T03:45:07Z",
           "created_by": "EXPOSE [8080/tcp]",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         },
         {
-          "created": "2026-11-14T09:16:57Z",
+          "created": "2026-11-30T03:45:07Z",
           "created_by": "ENTRYPOINT [\"java\" \"-XX:MaxRAMPercentage=75.0\" \"-jar\" \"/app/app.jar\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-30T03:45:07Z",
+          "created_by": "HEALTHCHECK \u0026{[\"CMD-SHELL\" \"wget -q -O /dev/null http://127.0.0.1:8080/actuator/health || exit 1\"] \"10s\" \"5s\" \"40s\" \"0s\" '\\n'}",
           "comment": "buildkit.dockerfile.v0",
           "empty_layer": true
         }
@@ -127,15 +150,26 @@
         "type": "layers",
         "diff_ids": [
           "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
-          "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604",
-          "sha256:a714898a9445207a44b6842f11dda456832c59e3ba0b1291b600a939ed17edd1",
-          "sha256:1e4a7451e54d8216e1ed1cd31d13f24100f9452ca0878f6275b05e27c8a1402a",
-          "sha256:1dc6b0160837a2dc78570cd427bb9d9a9a4103b73743aa41e09bb82ecbd3c979",
-          "sha256:b60aaef574f412fb973448f3c99d0ea6935de5fe6d13f493131d12ccaa604adb",
-          "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+          "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15",
+          "sha256:1003199a13f8309b2f098895e9f2e8438283b57cc375b0851eaca0625518fe57",
+          "sha256:753b8519b921293a092fc303e97da9623284e604b22343634785a290ba52704d",
+          "sha256:c73075c7408cb0ec7457e2a42c466ffd230ce1cf64e96ec32ed5be6db2f78d3f",
+          "sha256:84dfbdca24d2ba97cb501642d679fad9459703d5d53629130ea7b711affad3ad",
+          "sha256:33a7fddf0ae4976af207e257929fadada5a84011d3beb41efcf2c71008ec11dc",
+          "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
         ]
       },
       "config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD-SHELL",
+            "wget -q -O /dev/null http://127.0.0.1:8080/actuator/health || exit 1"
+          ],
+          "Interval": 10000000000,
+          "Timeout": 5000000000,
+          "StartPeriod": 40000000000,
+          "Retries": 10
+        },
         "Entrypoint": [
           "java",
           "-XX:MaxRAMPercentage=75.0",
@@ -148,14 +182,14 @@
           "LANG=en_US.UTF-8",
           "LANGUAGE=en_US:en",
           "LC_ALL=en_US.UTF-8",
-          "JAVA_VERSION=jdk-25.0.5+8"
+          "JAVA_VERSION=jdk-25.0.5.1+2"
         ],
         "Labels": {
           "com.docker.compose.project": "sprint2",
           "com.docker.compose.service": "backend",
-          "com.docker.compose.version": "5.6.0"
+          "com.docker.compose.version": "2.40.3"
         },
-        "User": "10001:10001",
+        "User": "spring:spring",
         "WorkingDir": "/app",
         "ExposedPorts": {
           "8080/tcp": {}
@@ -168,34 +202,38 @@
         "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
       },
       {
-        "Size": 20262400,
-        "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+        "Size": 26341376,
+        "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
       },
       {
-        "Size": 198315008,
-        "DiffID": "sha256:a714898a9445207a44b6842f11dda456832c59e3ba0b1291b600a939ed17edd1"
+        "Size": 198355968,
+        "DiffID": "sha256:1003199a13f8309b2f098895e9f2e8438283b57cc375b0851eaca0625518fe57"
       },
       {
         "Size": 2048,
-        "DiffID": "sha256:1e4a7451e54d8216e1ed1cd31d13f24100f9452ca0878f6275b05e27c8a1402a"
+        "DiffID": "sha256:753b8519b921293a092fc303e97da9623284e604b22343634785a290ba52704d"
       },
       {
         "Size": 7680,
-        "DiffID": "sha256:1dc6b0160837a2dc78570cd427bb9d9a9a4103b73743aa41e09bb82ecbd3c979"
+        "DiffID": "sha256:c73075c7408cb0ec7457e2a42c466ffd230ce1cf64e96ec32ed5be6db2f78d3f"
       },
       {
         "Size": 1536,
-        "DiffID": "sha256:b60aaef574f412fb973448f3c99d0ea6935de5fe6d13f493131d12ccaa604adb"
+        "DiffID": "sha256:84dfbdca24d2ba97cb501642d679fad9459703d5d53629130ea7b711affad3ad"
+      },
+      {
+        "Size": 9728,
+        "DiffID": "sha256:33a7fddf0ae4976af207e257929fadada5a84011d3beb41efcf2c71008ec11dc"
       },
       {
         "Size": 24733184,
-        "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+        "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
       }
     ]
   },
   "Results": [
     {
-      "Target": "sprint2-backend (alpine 3.24.4)",
+      "Target": "localhost:5000/sprint2/backend:v1.0.2 (alpine 3.24.4)",
       "Class": "os-pkgs",
       "Type": "alpine",
       "Packages": [
@@ -219,7 +257,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:8ca52f792c379ef59a091f5ea6b0bca6157c6aa0",
           "InstalledFiles": [
@@ -406,7 +444,7 @@
           "Name": "apk-tools",
           "Identifier": {
             "PURL": "pkg:apk/alpine/apk-tools@3.0.9-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "cee1f7d4978ea6b0"
+            "UID": "76d1e7cebe5d80a"
           },
           "Version": "3.0.9-r0",
           "Arch": "x86_64",
@@ -419,7 +457,7 @@
           "DependsOn": [
             "ca-certificates-bundle@20261020-r0",
             "libapk@3.0.9-r0",
-            "libcrypto3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
             "musl@1.2.6-r3",
             "zlib@1.3.2-r1"
           ],
@@ -451,7 +489,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:f482d0e3f6ec36fd4910358472c6b48be6388584",
           "InstalledFiles": [
@@ -529,7 +567,7 @@
           "Name": "ca-certificates",
           "Identifier": {
             "PURL": "pkg:apk/alpine/ca-certificates@20261020-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "6e5aa65436c21892"
+            "UID": "ac05fffc4e7a90a9"
           },
           "Version": "20261020-r0",
           "Arch": "x86_64",
@@ -542,11 +580,11 @@
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "DependsOn": [
             "busybox-binsh@1.37.0-r31",
-            "libcrypto3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:bb910099b0e7b8aaf6c91497986fdca3abb13d35",
           "InstalledFiles": [
@@ -709,7 +747,7 @@
           "Name": "coreutils",
           "Identifier": {
             "PURL": "pkg:apk/alpine/coreutils@9.11-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "a27babc79f30975f"
+            "UID": "e88017555ab1281a"
           },
           "Version": "9.11-r0",
           "Arch": "x86_64",
@@ -726,12 +764,12 @@
             "coreutils-fmt@9.11-r0",
             "coreutils-sha512sum@9.11-r0",
             "libattr@2.5.2-r2",
-            "libcrypto3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
             "musl@1.2.6-r3",
             "utmps-libs@0.1.3.3-r0"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:e1e2234ca36b617e3bc0b8a496b57b1819d4babc",
           "InstalledFiles": [
@@ -857,7 +895,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:2a0be6715c0c512ebb6c251f256ca4674b73f24d",
           "InstalledFiles": [
@@ -884,7 +922,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:ac14d89744a319d4d80fe58ec244c65dbfeeb992",
           "InstalledFiles": [
@@ -897,7 +935,7 @@
           "Name": "coreutils-sha512sum",
           "Identifier": {
             "PURL": "pkg:apk/alpine/coreutils-sha512sum@9.11-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "d72bbd14647e6541"
+            "UID": "ce5ce1b03d10d751"
           },
           "Version": "9.11-r0",
           "Arch": "x86_64",
@@ -908,11 +946,11 @@
           ],
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "DependsOn": [
-            "libcrypto3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:fdf41199aa75407780b031b17a78b3d7a11496e9",
           "InstalledFiles": [
@@ -937,7 +975,7 @@
           ],
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:767a747309e161473c67efbae5cf144ceb4c1865",
           "InstalledFiles": [
@@ -1017,7 +1055,7 @@
             "mkfontscale@1.2.4-r0"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:7955dda826362920d3dc96a3e3e0106a4492f01f",
           "InstalledFiles": [
@@ -1084,7 +1122,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:2a28043c2b53804ee978f356124fc9630d08ef5b",
           "InstalledFiles": [
@@ -1195,7 +1233,7 @@
             "zlib@1.3.2-r1"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:8a74de09396559a888cec101d205cf488d8a49c6",
           "InstalledFiles": [
@@ -1209,7 +1247,7 @@
           "Name": "libapk",
           "Identifier": {
             "PURL": "pkg:apk/alpine/libapk@3.0.9-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "2a1befcdcd392822"
+            "UID": "e51da4a1a3c8b5a1"
           },
           "Version": "3.0.9-r0",
           "Arch": "x86_64",
@@ -1220,8 +1258,8 @@
           ],
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "DependsOn": [
-            "libcrypto3@3.5.9-r0",
-            "libssl3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
+            "libssl3@3.5.9-r1",
             "musl@1.2.6-r3",
             "zlib@1.3.2-r1"
           ],
@@ -1253,7 +1291,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:f4c69d49fc5c27ab8a5f5fb1e38cd2322e5d7b57",
           "InstalledFiles": [
@@ -1281,7 +1319,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:08566ba5c7af97c25474be8b24e8b48f0116b67d",
           "InstalledFiles": [
@@ -1291,16 +1329,16 @@
           "AnalyzedBy": "apk"
         },
         {
-          "ID": "libcrypto3@3.5.9-r0",
+          "ID": "libcrypto3@3.5.9-r1",
           "Name": "libcrypto3",
           "Identifier": {
-            "PURL": "pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "3de134b31d66634f"
+            "PURL": "pkg:apk/alpine/libcrypto3@3.5.9-r1?arch=x86_64\u0026distro=3.24.4",
+            "UID": "8e7282bea8d7dd7e"
           },
-          "Version": "3.5.9-r0",
+          "Version": "3.5.9-r1",
           "Arch": "x86_64",
           "SrcName": "openssl",
-          "SrcVersion": "3.5.9-r0",
+          "SrcVersion": "3.5.9-r1",
           "Licenses": [
             "Apache-2.0"
           ],
@@ -1309,9 +1347,9 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
-          "Digest": "sha1:1c0dee9734cf22fc97cdd181913bbd710e6dfb08",
+          "Digest": "sha1:234e60c764bdb131e0efbfc0f96b996825a21c9a",
           "InstalledFiles": [
             "etc/ssl/ct_log_list.cnf",
             "etc/ssl/ct_log_list.cnf.dist",
@@ -1345,7 +1383,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:b09de66d12b7d34aa85ffddb49080db2f54b9836",
           "InstalledFiles": [
@@ -1373,7 +1411,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:2f7b261f7fcecc4eebd8b330e7f6fb80713bfe3a",
           "InstalledFiles": [
@@ -1383,16 +1421,16 @@
           "AnalyzedBy": "apk"
         },
         {
-          "ID": "libfontenc@1.1.9-r0",
+          "ID": "libfontenc@1.1.10-r0",
           "Name": "libfontenc",
           "Identifier": {
-            "PURL": "pkg:apk/alpine/libfontenc@1.1.9-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "515335fa07daa13f"
+            "PURL": "pkg:apk/alpine/libfontenc@1.1.10-r0?arch=x86_64\u0026distro=3.24.4",
+            "UID": "df053baa07548f63"
           },
-          "Version": "1.1.9-r0",
+          "Version": "1.1.10-r0",
           "Arch": "x86_64",
           "SrcName": "libfontenc",
-          "SrcVersion": "1.1.9-r0",
+          "SrcVersion": "1.1.10-r0",
           "Licenses": [
             "MIT"
           ],
@@ -1402,9 +1440,9 @@
             "zlib@1.3.2-r1"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
-          "Digest": "sha1:8178f288b66b5be36fa8cca23d39e8ccb899ca52",
+          "Digest": "sha1:b98490276ae1f5b06f1d575dbdfb0b56e6d723df",
           "InstalledFiles": [
             "usr/lib/libfontenc.so.1",
             "usr/lib/libfontenc.so.1.0.0"
@@ -1430,7 +1468,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:282d6642ccac87237e43a864159d73cf5abe7550",
           "InstalledFiles": [
@@ -1459,7 +1497,7 @@
             "zlib@1.3.2-r1"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:aadb0fae1f673f7f57c582ef75714050eca43b92",
           "InstalledFiles": [
@@ -1469,28 +1507,28 @@
           "AnalyzedBy": "apk"
         },
         {
-          "ID": "libssl3@3.5.9-r0",
+          "ID": "libssl3@3.5.9-r1",
           "Name": "libssl3",
           "Identifier": {
-            "PURL": "pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "c5a60e84169f3215"
+            "PURL": "pkg:apk/alpine/libssl3@3.5.9-r1?arch=x86_64\u0026distro=3.24.4",
+            "UID": "d2a80ff05bc6914f"
           },
-          "Version": "3.5.9-r0",
+          "Version": "3.5.9-r1",
           "Arch": "x86_64",
           "SrcName": "openssl",
-          "SrcVersion": "3.5.9-r0",
+          "SrcVersion": "3.5.9-r1",
           "Licenses": [
             "Apache-2.0"
           ],
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "DependsOn": [
-            "libcrypto3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
-          "Digest": "sha1:20c4c90ea9d20a9dd3a04deadf2c6c4f64233643",
+          "Digest": "sha1:96248cc7b8903016f317ab3786fc7592c283a05c",
           "InstalledFiles": [
             "usr/lib/libssl.so.3"
           ],
@@ -1515,7 +1553,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:c51aa7b24d05a354a837effb94aebbd84290ce6f",
           "InstalledFiles": [
@@ -1529,7 +1567,7 @@
           "Name": "mkfontscale",
           "Identifier": {
             "PURL": "pkg:apk/alpine/mkfontscale@1.2.4-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "ad9cbe38dcb59621"
+            "UID": "aa5fdff7e0510e88"
           },
           "Version": "1.2.4-r0",
           "Arch": "x86_64",
@@ -1542,12 +1580,12 @@
           "DependsOn": [
             "busybox-binsh@1.37.0-r31",
             "freetype@2.14.3-r0",
-            "libfontenc@1.1.9-r0",
+            "libfontenc@1.1.10-r0",
             "musl@1.2.6-r3",
             "zlib@1.3.2-r1"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:204aff7809f6bf1dc25229b6df32f8efb077c4ad",
           "InstalledFiles": [
@@ -1601,7 +1639,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:f55f35a99bc46f722f804cdcc1bb300e840ce4d7",
           "InstalledFiles": [
@@ -1642,7 +1680,7 @@
           ],
           "Maintainer": "TBK \u003calpine@jjtc.eu\u003e",
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:4f510d3a58e145d362425e6a7e43bf02f96ab2f8",
           "InstalledFiles": [
@@ -1700,29 +1738,29 @@
           "AnalyzedBy": "apk"
         },
         {
-          "ID": "openssl@3.5.9-r0",
+          "ID": "openssl@3.5.9-r1",
           "Name": "openssl",
           "Identifier": {
-            "PURL": "pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
-            "UID": "5da5422ed30cee1"
+            "PURL": "pkg:apk/alpine/openssl@3.5.9-r1?arch=x86_64\u0026distro=3.24.4",
+            "UID": "35e33bcfb4f548e0"
           },
-          "Version": "3.5.9-r0",
+          "Version": "3.5.9-r1",
           "Arch": "x86_64",
           "SrcName": "openssl",
-          "SrcVersion": "3.5.9-r0",
+          "SrcVersion": "3.5.9-r1",
           "Licenses": [
             "Apache-2.0"
           ],
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "DependsOn": [
-            "libcrypto3@3.5.9-r0",
-            "libssl3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
+            "libssl3@3.5.9-r1",
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
-          "Digest": "sha1:ea94f01feeb149a85f4402f5f713a25e90f77011",
+          "Digest": "sha1:6c5358e9bb8127d94e145327333e97548fb9859c",
           "InstalledFiles": [
             "usr/bin/openssl"
           ],
@@ -1749,7 +1787,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:2e7573caa5d37dad9b4f2294c0054617a50837c4",
           "InstalledFiles": [
@@ -1783,7 +1821,7 @@
             "p11-kit@0.26.2-r0"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:2689d3b80f3cd069ea0d935bdc32208f8080f4e0",
           "InstalledFiles": [
@@ -1839,7 +1877,7 @@
             "musl@1.2.6-r3"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:039dc07e1b15edd0f1e67236999518d39c4114c7",
           "InstalledFiles": [
@@ -1853,7 +1891,7 @@
           "Name": "ssl_client",
           "Identifier": {
             "PURL": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
-            "UID": "3e7a1baa8bc3bfe0"
+            "UID": "e9277008026f2485"
           },
           "Version": "1.37.0-r31",
           "Arch": "x86_64",
@@ -1864,8 +1902,8 @@
           ],
           "Maintainer": "Sören Tempel \u003csoeren+alpine@soeren-tempel.net\u003e",
           "DependsOn": [
-            "libcrypto3@3.5.9-r0",
-            "libssl3@3.5.9-r0",
+            "libcrypto3@3.5.9-r1",
+            "libssl3@3.5.9-r1",
             "musl@1.2.6-r3"
           ],
           "Layer": {
@@ -1893,7 +1931,7 @@
           ],
           "Maintainer": "Natanael Copa \u003cncopa@alpinelinux.org\u003e",
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:08b3827f55f9cc5691e27f68d03d741bf9422a0b",
           "InstalledFiles": [
@@ -2523,7 +2561,7 @@
             "skalibs-libs@2.15.0.0-r0"
           ],
           "Layer": {
-            "DiffID": "sha256:8837abb7974d311648752eb3629a5c0ca8bf7a4e84472992177908ef1fe01604"
+            "DiffID": "sha256:aab5a325d6c8e66f97cf4680caf3179e0cc5c1d6c4f6e923e2fd110d38daca15"
           },
           "Digest": "sha1:a37c749a0603db5a8d5a26bd35c20a15b79677bd",
           "InstalledFiles": [
@@ -2560,59 +2598,6 @@
           ],
           "AnalyzedBy": "apk"
         }
-      ],
-      "Vulnerabilities": [
-        {
-          "VulnerabilityID": "CVE-2026-4738",
-          "PkgID": "zlib@1.3.2-r1",
-          "PkgName": "zlib",
-          "PkgIdentifier": {
-            "PURL": "pkg:apk/alpine/zlib@1.3.2-r1?arch=x86_64\u0026distro=3.24.4",
-            "UID": "926381dc853769fb"
-          },
-          "InstalledVersion": "1.3.2-r1",
-          "FixedVersion": "1.4-r0",
-          "Status": "fixed",
-          "Layer": {
-            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
-          },
-          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-4738",
-          "DataSource": {
-            "ID": "alpine",
-            "Name": "Alpine Secdb",
-            "URL": "https://secdb.alpinelinux.org/"
-          },
-          "Fingerprint": "sha256:63263d812a76c6b8ead5ee92c76f2cbd075e2a66717bc03b1c59dc0b5a36b9da",
-          "Title": "Improper Restriction of Operations within the Bounds of a Memory Buffe ...",
-          "Description": "Improper Restriction of Operations within the Bounds of a Memory Buffer vulnerability in OSGeo gdal (frmts/zlib/contrib/infback9 modules). This vulnerability is associated with program files inftree9.C‎.\n\nThis issue affects gdal: before 3.11.0.",
-          "Severity": "MEDIUM",
-          "CweIDs": [
-            "CWE-119"
-          ],
-          "VendorSeverity": {
-            "bitnami": 4,
-            "julia": 4,
-            "ubuntu": 2
-          },
-          "CVSS": {
-            "bitnami": {
-              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/S:P/AU:Y/R:U/V:C/RE:L/U:Amber",
-              "V40Score": 9.4
-            },
-            "julia": {
-              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/S:P/AU:Y/R:U/V:C/RE:L/U:Amber",
-              "V40Score": 9.4
-            }
-          },
-          "References": [
-            "https://github.com/OSGeo/gdal/pull/12244",
-            "https://github.com/advisories/GHSA-hp6p-5qh5-w9fj",
-            "https://nvd.nist.gov/vuln/detail/CVE-2026-4738",
-            "https://www.cve.org/CVERecord?id=CVE-2026-4738"
-          ],
-          "PublishedDate": "2026-03-24T04:17:29Z",
-          "LastModifiedDate": "2026-06-17T10:57:09.03Z"
-        }
       ]
     },
     {
@@ -2632,7 +2617,7 @@
             "LGPL-2.1-only"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/logback-classic-1.5.38.jar",
           "AnalyzedBy": "jar"
@@ -2649,7 +2634,7 @@
             "LGPL-2.1-only"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/logback-core-1.5.38.jar",
           "AnalyzedBy": "jar"
@@ -2662,7 +2647,7 @@
           },
           "Version": "0.0.1-SNAPSHOT",
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar",
           "AnalyzedBy": "jar"
@@ -2678,7 +2663,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/jackson-annotations-2.21.jar",
           "AnalyzedBy": "jar"
@@ -2694,7 +2679,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/HikariCP-7.0.2.jar",
           "AnalyzedBy": "jar"
@@ -2710,7 +2695,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/commons-logging-1.3.6.jar",
           "AnalyzedBy": "jar"
@@ -2726,7 +2711,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/micrometer-commons-1.17.2.jar",
           "AnalyzedBy": "jar"
@@ -2742,7 +2727,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/micrometer-core-1.17.2.jar",
           "AnalyzedBy": "jar"
@@ -2758,7 +2743,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/micrometer-jakarta9-1.17.2.jar",
           "AnalyzedBy": "jar"
@@ -2774,7 +2759,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/micrometer-observation-1.17.2.jar",
           "AnalyzedBy": "jar"
@@ -2791,7 +2776,7 @@
             "GPL-2.0-with-classpath-exception"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/jakarta.annotation-api-3.0.0.jar",
           "AnalyzedBy": "jar"
@@ -2807,7 +2792,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/log4j-api-2.25.5.jar",
           "AnalyzedBy": "jar"
@@ -2823,7 +2808,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/log4j-to-slf4j-2.25.5.jar",
           "AnalyzedBy": "jar"
@@ -2839,7 +2824,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/tomcat-embed-core-11.0.27.jar",
           "AnalyzedBy": "jar"
@@ -2855,7 +2840,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/tomcat-embed-el-11.0.27.jar",
           "AnalyzedBy": "jar"
@@ -2871,7 +2856,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/tomcat-embed-websocket-11.0.27.jar",
           "AnalyzedBy": "jar"
@@ -2887,7 +2872,7 @@
             "MIT"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/checker-qual-3.55.1.jar",
           "AnalyzedBy": "jar"
@@ -2904,7 +2889,7 @@
             "BSD-2-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/HdrHistogram-2.2.2.jar",
           "AnalyzedBy": "jar"
@@ -2920,7 +2905,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/jspecify-1.0.1.jar",
           "AnalyzedBy": "jar"
@@ -2936,7 +2921,7 @@
             "BSD-2-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/postgresql-42.7.14.jar",
           "AnalyzedBy": "jar"
@@ -2952,7 +2937,7 @@
             "MIT"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/jul-to-slf4j-2.0.20.jar",
           "AnalyzedBy": "jar"
@@ -2968,7 +2953,7 @@
             "MIT"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/slf4j-api-2.0.20.jar",
           "AnalyzedBy": "jar"
@@ -2984,7 +2969,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3000,7 +2985,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-actuator-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3016,7 +3001,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-actuator-autoconfigure-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3032,7 +3017,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-autoconfigure-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3048,7 +3033,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-health-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3064,7 +3049,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-http-converter-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3080,7 +3065,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-jackson-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3096,7 +3081,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-jarmode-tools-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3112,7 +3097,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-jdbc-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3128,7 +3113,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-micrometer-metrics-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3144,7 +3129,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-micrometer-observation-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3160,7 +3145,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-persistence-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3176,7 +3161,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-servlet-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3192,7 +3177,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-sql-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3208,7 +3193,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-tomcat-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3224,7 +3209,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-transaction-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3240,7 +3225,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-web-server-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3256,7 +3241,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-boot-webmvc-4.1.2.jar",
           "AnalyzedBy": "jar"
@@ -3273,7 +3258,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-aop-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3290,7 +3275,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-beans-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3307,7 +3292,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-context-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3324,7 +3309,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-core-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3341,7 +3326,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-expression-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3358,7 +3343,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-jdbc-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3375,7 +3360,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-tx-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3392,7 +3377,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-web-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3409,7 +3394,7 @@
             "BSD-3-Clause"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/spring-webmvc-7.0.10.jar",
           "AnalyzedBy": "jar"
@@ -3425,7 +3410,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/snakeyaml-2.6.jar",
           "AnalyzedBy": "jar"
@@ -3441,7 +3426,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/jackson-core-3.1.7.jar",
           "AnalyzedBy": "jar"
@@ -3457,7 +3442,7 @@
             "Apache-2.0"
           ],
           "Layer": {
-            "DiffID": "sha256:905259b7a6c7a0911713e69e66fbc05de54e0f3fae7560bd42afa9acbbd8f130"
+            "DiffID": "sha256:9cf1a1d38e11ac570ce69939f3d523f31ccaaf785ed7c22f566901f4bdfc62e3"
           },
           "FilePath": "app/app.jar/BOOT-INF/lib/jackson-databind-3.1.7.jar",
           "AnalyzedBy": "jar"
