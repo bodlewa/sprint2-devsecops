@@ -1,132 +1,271 @@
-<div class="page-shell">
-  <header class="topbar">
-    <a class="brand" href="/" aria-label="Cyber-Tech home">
+<div class="dashboard-shell">
+  <aside class="sidebar" aria-label="Primary navigation">
+    <a class="brand" href="#overview" aria-label="Cyber-Tech dashboard">
       <span class="brand-mark" aria-hidden="true">C</span>
-      <span class="brand-name">cyber<span>-tech</span></span>
+      <span class="brand-name">cyber<span>tech</span></span>
     </a>
-    <div class="topbar-meta">
-      <span class="edition-label">DEVSECOPS PLATFORM</span>
-      <span class="topbar-divider" aria-hidden="true"></span>
-      <span class="sprint-label">SPRINT 02</span>
+
+    <div class="workspace-switcher">
+      <span class="workspace-mark">S2</span>
+      <span class="workspace-copy">
+        <span class="workspace-label">WORKSPACE</span>
+        <span class="workspace-name">Sprint 02</span>
+      </span>
+      <span class="workspace-chevron" aria-hidden="true">⌄</span>
     </div>
-    <span class="environment-badge">
-      <span class="environment-dot" aria-hidden="true"></span>
-      DEVELOPMENT
-    </span>
-  </header>
 
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> BUILD WITH CONFIDENCE</p>
-        <h1 id="hero-title">Ship better.<br /><span>Ship securely.</span></h1>
-        <p class="hero-description">
-          A clearer path from your first commit to a release you can trust.
-          Bring your build, security checks, and delivery into one workflow.
-        </p>
-        <div class="hero-footnote">
-          <span class="footnote-icon" aria-hidden="true">↗</span>
-          <span>Small steps. Safer releases.</span>
-        </div>
+    <nav class="primary-nav">
+      <p class="nav-heading">WORKSPACE</p>
+      <a class="nav-link is-active" href="#overview" aria-current="page">
+        <span class="nav-icon" aria-hidden="true">◫</span>
+        <span>Overview</span>
+        <span class="nav-count">01</span>
+      </a>
+      <a class="nav-link" href="#pipeline">
+        <span class="nav-icon" aria-hidden="true">⌘</span>
+        <span>Delivery pipeline</span>
+      </a>
+      <a class="nav-link" href="#security">
+        <span class="nav-icon" aria-hidden="true">◇</span>
+        <span>Security posture</span>
+      </a>
+
+      <p class="nav-heading nav-heading-spaced">ENVIRONMENT</p>
+      <div class="environment-link">
+        <span class="environment-dot" aria-hidden="true"></span>
+        <span>Development</span>
+        <span class="environment-state">LIVE</span>
       </div>
+    </nav>
 
-      <aside class="status-card" aria-live="polite" aria-labelledby="status-title">
-        <div class="status-card-heading">
-          <div>
-            <p class="card-kicker">SYSTEM CHECK</p>
-            <h2 id="status-title">Backend connection</h2>
-          </div>
-          <span
-            class="status-indicator"
-            [class.is-online]="backendState === 'success'"
-            [class.is-pending]="backendState === 'loading'"
-            [class.is-offline]="backendState === 'error'"
-            [attr.aria-label]="backendState"
-          ></span>
-        </div>
+    <div class="sidebar-bottom">
+      <div class="sidebar-connection">
+        <span class="connection-dot"
+          [class.is-online]="backendState === 'success'"
+          [class.is-pending]="backendState === 'loading'"
+          [class.is-offline]="backendState === 'error'"
+          aria-hidden="true"
+        ></span>
+        <span>
+          <span class="connection-label">API CONNECTION</span>
+          <span class="connection-value">
+            @if (backendState === 'loading') {
+              Checking...
+            } @else if (backendState === 'error') {
+              Offline
+            } @else {
+              Connected
+            }
+          </span>
+        </span>
+      </div>
+      <div class="sidebar-footer">
+        <span class="footer-avatar">CT</span>
+        <span class="footer-user">
+          <span class="footer-user-name">Cyber-Tech</span>
+          <span class="footer-user-role">DevSecOps team</span>
+        </span>
+        <span class="footer-menu" aria-hidden="true">···</span>
+      </div>
+    </div>
+  </aside>
 
-        @if (backendState === 'loading') {
-          <div class="status-message">
-            <span class="status-symbol loading-symbol" aria-hidden="true">↻</span>
-            <p>Connecting to the backend...</p>
-          </div>
-        } @else if (backendState === 'error') {
-          <div class="status-message error-message">
-            <span class="status-symbol" aria-hidden="true">!</span>
-            <div>
-              <p class="status-result">Connection needs attention</p>
-              <p class="status-detail">{{ backendError }}</p>
-            </div>
-          </div>
-          <button class="retry-button" type="button" (click)="loadBackendStatus()">
-            Retry connection <span aria-hidden="true">↗</span>
-          </button>
-        } @else {
-          @if (helloResponse; as response) {
-            <div class="status-message success-message">
-              <span class="status-symbol" aria-hidden="true">✓</span>
-              <div>
-                <p class="status-result">{{ response.message }}</p>
-                <p class="status-detail">API status: {{ response.status }}</p>
-              </div>
-            </div>
-          }
-        }
-        <div class="status-card-footer">
-          <span>API</span>
-          <span>/api/hello</span>
-        </div>
-      </aside>
+  <div class="dashboard-main">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <span>Workspace</span>
+        <span class="breadcrumb-separator" aria-hidden="true">/</span>
+        <strong>Sprint 02</strong>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-date">DEVSECOPS PLATFORM</span>
+        <span class="topbar-divider" aria-hidden="true"></span>
+        <span class="topbar-environment">
+          <span class="environment-dot" aria-hidden="true"></span>
+          Development
+        </span>
+      </div>
+    </header>
 
-      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
-      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-    </section>
-
-    <section class="workflow-section" aria-labelledby="workflow-title">
-      <div class="section-heading">
+    <main id="overview" class="dashboard-content">
+      <section class="page-heading" aria-labelledby="page-title">
         <div>
-          <p class="section-kicker">YOUR DELIVERY WORKFLOW</p>
-          <h2 id="workflow-title">From commit to confident release.</h2>
+          <p class="eyebrow">SPRINT 02 <span aria-hidden="true">/</span> DELIVERY</p>
+          <h1 id="page-title">Delivery overview</h1>
+          <p class="page-subtitle">A clear view of your build, security, and runtime health.</p>
         </div>
-        <p class="section-note">A secure foundation for every sprint.</p>
+        <button
+          class="refresh-button"
+          type="button"
+          (click)="loadBackendStatus()"
+          [disabled]="backendState === 'loading'"
+          aria-label="Refresh backend connection"
+        >
+          <span class="refresh-icon" aria-hidden="true">↻</span>
+          Refresh status
+        </button>
+      </section>
+
+      <section class="hero-panel" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="hero-chip"><span class="chip-dot" aria-hidden="true"></span> SECURE DELIVERY</span>
+          <h2 id="hero-title">Ship securely.<br /><span>Deliver confidently.</span></h2>
+          <p>Build security into every step, from your first commit to production-ready containers.</p>
+          <a class="hero-link" href="#pipeline">Explore the pipeline <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-graphic" aria-hidden="true">
+          <div class="graphic-orbit orbit-outer"></div>
+          <div class="graphic-orbit orbit-inner"></div>
+          <div class="graphic-core">
+            <span class="core-check">✓</span>
+            <span class="core-label">SECURE<br />BY DESIGN</span>
+          </div>
+          <span class="graphic-node node-top">01</span>
+          <span class="graphic-node node-right">02</span>
+          <span class="graphic-node node-bottom">03</span>
+        </div>
+      </section>
+
+      <section class="service-section" aria-label="Runtime services">
+        <article class="service-card">
+          <div class="service-card-heading">
+            <span class="service-icon api-icon" aria-hidden="true">A</span>
+            <span class="service-label">BACKEND API</span>
+            <span class="service-dot"
+              [class.is-online]="backendState === 'success'"
+              [class.is-pending]="backendState === 'loading'"
+              [class.is-offline]="backendState === 'error'"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <div class="service-value">
+            @if (backendState === 'loading') {
+              Checking...
+            } @else if (backendState === 'error') {
+              Offline
+            } @else {
+              Online
+            }
+          </div>
+          <div class="service-detail"><code>/api/hello</code><span>Spring Boot</span></div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-heading">
+            <span class="service-icon database-icon" aria-hidden="true">D</span>
+            <span class="service-label">DATABASE</span>
+            <span class="service-dot"
+              [class.is-online]="helloResponse?.database === 'up'"
+              [class.is-offline]="backendState === 'error' || helloResponse?.database === 'down'"
+              [class.is-pending]="backendState === 'loading'"
+              aria-hidden="true"
+            ></span>
+          </div>
+          <div class="service-value">
+            @if (backendState === 'loading') {
+              Checking...
+            } @else if (backendState === 'error') {
+              Unavailable
+            } @else if (helloResponse?.database === 'up') {
+              Ready
+            } @else {
+              Needs attention
+            }
+          </div>
+          <div class="service-detail"><code>PostgreSQL</code><span>Private network</span></div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-heading">
+            <span class="service-icon frontend-icon" aria-hidden="true">W</span>
+            <span class="service-label">WEB APP</span>
+            <span class="service-dot is-online" aria-hidden="true"></span>
+          </div>
+          <div class="service-value">Serving</div>
+          <div class="service-detail"><code>Nginx</code><span>Port 8080</span></div>
+        </article>
+      </section>
+
+      <div class="dashboard-grid">
+        <section id="pipeline" class="pipeline-panel" aria-labelledby="pipeline-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">FROM COMMIT TO RELEASE</p>
+              <h2 id="pipeline-title">Delivery pipeline</h2>
+            </div>
+            <span class="panel-badge"><span aria-hidden="true">●</span> 3 STAGES</span>
+          </div>
+
+          <div class="pipeline-list">
+            <article class="pipeline-stage">
+              <span class="stage-number">01</span>
+              <span class="stage-icon build-stage" aria-hidden="true">↳</span>
+              <div class="stage-copy">
+                <h3>Build</h3>
+                <p>Repeatable builds with lean, multi-stage containers.</p>
+              </div>
+              <span class="stage-status">AUTOMATE</span>
+              <span class="stage-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="pipeline-stage">
+              <span class="stage-number">02</span>
+              <span class="stage-icon secure-stage" aria-hidden="true">◇</span>
+              <div class="stage-copy">
+                <h3>Secure</h3>
+                <p>Scan images and reduce risk before deployment.</p>
+              </div>
+              <span class="stage-status">SHIFT LEFT</span>
+              <span class="stage-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="pipeline-stage">
+              <span class="stage-number">03</span>
+              <span class="stage-icon deliver-stage" aria-hidden="true">⇧</span>
+              <div class="stage-copy">
+                <h3>Deliver</h3>
+                <p>Publish versioned images, ready for release.</p>
+              </div>
+              <span class="stage-status">VERSIONED</span>
+              <span class="stage-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </section>
+
+        <section id="security" class="security-panel" aria-labelledby="security-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">CONTAINER BASELINE</p>
+              <h2 id="security-title">Security posture</h2>
+            </div>
+            <span class="security-score">✓</span>
+          </div>
+          <p class="security-summary">Hardening measures in place for this sprint.</p>
+          <ul class="security-list">
+            <li><span class="check-mark" aria-hidden="true">✓</span><span>Non-root containers</span></li>
+            <li><span class="check-mark" aria-hidden="true">✓</span><span>Segmented networks</span></li>
+            <li><span class="check-mark" aria-hidden="true">✓</span><span>Health checks and limits</span></li>
+            <li><span class="check-mark" aria-hidden="true">✓</span><span>Versioned image tags</span></li>
+          </ul>
+          <div class="security-footer">
+            <span>SPRINT TASKS 04–08</span>
+            <span class="security-complete">HARDENED</span>
+          </div>
+        </section>
       </div>
 
-      <div class="workflow-grid">
-        <article class="workflow-card">
-          <div class="workflow-card-top">
-            <span class="step-number">01</span>
-            <span class="workflow-icon icon-build" aria-hidden="true">↳</span>
-          </div>
-          <h3>Build</h3>
-          <p>Turn changes into a repeatable, reliable build.</p>
-          <span class="card-tag">AUTOMATE EARLY</span>
-        </article>
-        <article class="workflow-card">
-          <div class="workflow-card-top">
-            <span class="step-number">02</span>
-            <span class="workflow-icon icon-secure" aria-hidden="true">◇</span>
-          </div>
-          <h3>Secure</h3>
-          <p>Make security part of the process, not an afterthought.</p>
-          <span class="card-tag">SHIFT LEFT</span>
-        </article>
-        <article class="workflow-card">
-          <div class="workflow-card-top">
-            <span class="step-number">03</span>
-            <span class="workflow-icon icon-release" aria-hidden="true">↗</span>
-          </div>
-          <h3>Deliver</h3>
-          <p>Move from validated changes to release with confidence.</p>
-          <span class="card-tag">SHIP WITH CARE</span>
-        </article>
-      </div>
-    </section>
+      @if (backendState === 'error') {
+        <div class="connection-alert" role="alert">
+          <span class="alert-icon" aria-hidden="true">!</span>
+          <span>{{ backendError }}</span>
+          <button type="button" (click)="loadBackendStatus()">Retry connection</button>
+        </div>
+      }
 
-    <footer class="page-footer">
-      <span><span class="footer-mark">C</span> CYBER-TECH · SPRINT 02</span>
-      <span>BUILT FOR BETTER DELIVERY</span>
-    </footer>
-  </main>
+      <footer class="page-footer">
+        <span><span class="footer-mark">C</span> CYBER-TECH <span class="footer-separator">/</span> DEVSECOPS</span>
+        <span>BUILT FOR BETTER DELIVERY</span>
+      </footer>
+    </main>
+  </div>
 </div>
 
 <router-outlet />

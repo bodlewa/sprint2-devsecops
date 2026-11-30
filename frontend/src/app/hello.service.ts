@@ -5,6 +5,7 @@ import { Observable } from 'rxjs';
 export interface HelloResponse {
   message: string;
   status: string;
+  database: string;
 }
 
 @Injectable({ providedIn: 'root' })

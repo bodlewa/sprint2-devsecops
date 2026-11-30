@@ -7,7 +7,7 @@ import { HelloResponse, HelloService } from './hello.service';
   selector: 'app-root',
   imports: [RouterOutlet],
   templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css', './app.component-status.css']
+  styleUrls: ['./app.component-status.css']
 })
 export class AppComponent implements OnInit {
   title = 'sprint-frontend';
