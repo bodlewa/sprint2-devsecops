@@ -51,3 +51,4 @@ trivy image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 \
 The loopback-only registry is intended for local training use; use the
 organization's authenticated registry for shared or production deployments.
 # sprint2-devsecops2
+# sprint2-devsecops2
